@@ -10,6 +10,7 @@ Letztes Update 2012.
 ![image](https://github.com/vdr-projects/vdr-plugin-ac3mode/assets/3519517/dac99b4c-3e7e-4aba-9c37-cc336fd6cf1a)
 
 ==Links==
-# [http://www.vdr-portal.de/board/thread.php?threadid=32135 Link auf Thread im VDR-Forum]
-# [http://www.vdr-portal.de/board/thread.php?threadid=113653|Link auf Thread im VDR-Forum]
+
+# [Link auf Thread im VDR-Forum](http://www.vdr-portal.de/board/thread.php?threadid=32135)
+# [Link auf Thread im VDR-Forum](http://www.vdr-portal.de/board/thread.php?threadid=113653)
 
