@@ -7,7 +7,8 @@ Das AC3mode-Plugin zeigt beim Wechsel auf eine AC3-Spur die Anzahl der Dolby-Dig
 Letztes Update 2012.
 
 ==Bilder==
-[[Bild:ac3mode-plugin.jpg|thumb|none|''PCM...'']]
+![image](https://github.com/vdr-projects/vdr-plugin-ac3mode/assets/3519517/dac99b4c-3e7e-4aba-9c37-cc336fd6cf1a)
+
 
 ==Versions-Historie==
 {| width=100% class="wikitable"
