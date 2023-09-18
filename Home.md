@@ -1,5 +1,7 @@
 # Beschreibung
-'''Autor:''' Michael Baer
+**Ursprünglicher Autor:** Michael Baer
+
+Aktuell hat wird das Projekt im Kontext der "vdr-projects"-Organisation grundlegend weitergepflegt.
 
 Das AC3mode-Plugin zeigt beim Wechsel auf eine AC3-Spur die Anzahl der Dolby-Digital-Kanäle (5.1, Dolby Stereo etc.) an.
 
