@@ -13,6 +13,6 @@ Letztes Update 2012.
 
 # Links
 
-# [Link auf Thread im VDR-Forum](http://www.vdr-portal.de/board/thread.php?threadid=32135)
-# [Link auf Thread im VDR-Forum](http://www.vdr-portal.de/board/thread.php?threadid=113653)
+* [Link auf Thread im VDR-Forum](http://www.vdr-portal.de/board/thread.php?threadid=32135)
+* [Link auf Thread im VDR-Forum](http://www.vdr-portal.de/board/thread.php?threadid=113653)
 
